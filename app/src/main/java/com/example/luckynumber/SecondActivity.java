@@ -50,7 +50,7 @@ public class SecondActivity extends AppCompatActivity {
         i.setType("text/plain");
         //Additional Info
         i.putExtra(Intent.EXTRA_SUBJECT,userName+"got lucky today!");
-        i.putExtra(Intent.EXTRA_TEXT, "His Lucky Number is: " + randomNum);
+        i.putExtra(Intent.EXTRA_TEXT, "Their Lucky Number is: " + randomNum);
         //shows the list of applications that can share this information.
         //for the user to decide which application to share it with.
         startActivity(Intent.createChooser(i, "Choose a Platform"));
